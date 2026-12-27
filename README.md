@@ -2,6 +2,31 @@
 
 Ein eigenständiger, direkt im Browser lauffähiger Drum-Synthesizer und 16-Step-Sequencer im Stil der legendären Roland **TR-808** und **TR-909** — vollständig in einer einzigen `index.html`-Datei mit **100 % nativer Web Audio API** (keine externen Samples, keine CDN-Abhängigkeiten).
 
+## Screenshots
+
+### 1. Übersicht — 909 Warehouse Techno (Desktop)
+![TR-809 Übersicht — 909 Warehouse Techno](screenshots/01-overview-909-techno.png)
+
+### 2. Live-Wiedergabe mit Lauflicht-LEDs & Peak-Meter
+![TR-809 Live-Wiedergabe mit aktiven LEDs](screenshots/02-playing-active-leds.png)
+
+### 3. Electro Funk (808 Classic Preset)
+![TR-809 Electro Funk 808 Classic](screenshots/03-electro-funk-808.png)
+
+### 4. Hard Industrial Gabber/Acid — Mute & Solo
+![TR-809 Industrial Rave Kit mit Mute und Solo](screenshots/04-industrial-rave-kit.png)
+
+### 5. Random Kit, Spur-Randomizer & Drehregler-Tooltip
+![TR-809 Random Kit und Spur-Randomizer](screenshots/05-random-kit-and-track-randomizer.png)
+
+### 6. Info- & Bedienungsdialog
+![TR-809 Info-Modal](screenshots/06-info-modal-about.png)
+
+### 7 & 8. Smartphone- & Tablet-Ansicht (Responsive Touch UI)
+| Bedienpanel & Transport | Sequencer-Grid (2×8 Steps) |
+| :---: | :---: |
+| ![TR-809 Mobile Controls](screenshots/07-mobile-top-controls.png) | ![TR-809 Mobile Sequencer Grid](screenshots/08-mobile-sequencer-grid.png) |
+
 ## Features
 
 - **8 Spuren × 16 Steps:** Klassische TR-Farbkodierung in 4er-Blöcken (Rot, Orange, Gelb, Weiß) mit synchroner LED-Lauflicht-Anzeige.
